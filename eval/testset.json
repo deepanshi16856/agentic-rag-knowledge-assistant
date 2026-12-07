@@ -1,0 +1,12 @@
+[
+  {"question": "How many days of paid annual leave do full-time employees get?", "expected_source": "acme_leave_policy.pdf", "expected_phrase": "24 days"},
+  {"question": "How many unused leave days can be carried over to next year?", "expected_source": "acme_leave_policy.pdf", "expected_phrase": "10 unused days"},
+  {"question": "When do I need a medical certificate for sick leave?", "expected_source": "acme_leave_policy.pdf", "expected_phrase": "medical certificate"},
+  {"question": "How long is parental leave for primary caregivers?", "expected_source": "acme_leave_policy.pdf", "expected_phrase": "26 weeks"},
+  {"question": "How far in advance must I request a long absence?", "expected_source": "acme_leave_policy.pdf", "expected_phrase": "14 days in advance"},
+  {"question": "How many days a week can I work from home?", "expected_source": "acme_remote_work_security.pdf", "expected_phrase": "3 days per week"},
+  {"question": "How much is the home office allowance?", "expected_source": "acme_remote_work_security.pdf", "expected_phrase": "500 USD"},
+  {"question": "After how many minutes must laptops auto-lock?", "expected_source": "acme_remote_work_security.pdf", "expected_phrase": "5 minutes"},
+  {"question": "How quickly must a lost device be reported?", "expected_source": "acme_remote_work_security.pdf", "expected_phrase": "within 1 hour"},
+  {"question": "Is multi-factor authentication required?", "expected_source": "acme_remote_work_security.pdf", "expected_phrase": "Multi-factor authentication"}
+]
